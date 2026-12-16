@@ -3,7 +3,7 @@ name: video-tool-finder
 description: "Pick the right open-source tool, library or agent skill for a video job before building it. A researched catalog of ~105 GitHub repos (editing/cleanup, motion graphics, Claude video skills and style packs, audio/voice/captions, 3D) with what each does best, when to use it, when not to, license and install. Use when the user asks 'what should I use to make/edit X', 'is there a tool/skill for…', is planning a video, motion graphic, voiceover, caption, 3D or code-rendered film and the approach isn't decided yet, or invokes '/video-tool-finder'. Also use it yourself before starting any video build where the stack hasn't been chosen."
 metadata:
   version: 1.1.0
-  last_updated: 2026-11-19
+  last_updated: 2026-12-16
 ---
 
 # Video Tool Finder
@@ -55,7 +55,7 @@ Code-rendered films (Opus 5.5 style) all share one pipeline: a web page draws fr
 | Screen recording | OBS Studio | macOS screenshot tool |
 | Video editor GUI (free, open-source) | Kdenlive | Shotcut, OpenShot |
 | Reverse-engineer a video shot-by-shot | Rea-Video | `mograph-snatcher`, manual analysis |
-| Code agent → video agent (hybrid workflow) | OpenFilm | HyperFrames, Remotion |
+| Code agent → video agent (hybrid workflow) | OpenFilm | Orkas, HyperFrames, Remotion |
 | Motion graphics in code, agent-driven | HyperFrames | Remotion, Motion Canvas |
 | Product promo / launch film from screenshots | video-shotcraft | huashu-motion, Remotion |
 | Pick a named visual style for a code film | lemo-opuscar | mg-styles-15, animate |
@@ -175,6 +175,10 @@ Use when: analyzing reference videos to learn their production method before rec
 **OpenFilm** — github.com/openfilm/openfilm · MIT · 8.5k★ · desktop app
 Best at: turning any coding agent into a video agent — each shot becomes an editable web page (images/animations in HTML/CSS), timeline editor like CapCut, MP4 export.
 Use when: a hybrid workflow where code generates shots but a human wants timeline control. 5,800+ stars but young; watch for stability.
+
+**Orkas** — [github.com/Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas) · MIT · desktop app (macOS, Windows)
+Best at: combining code-defined HTML motion graphics with supplied footage, narration, and captions in an editable project using its [built-in VideoStudio workflow](https://orkas.ai/use/make-videos/?source=gh_video_tool_finder&lang=en).
+Use when: an agent prepares the cut and graphics, and someone needs to review or revise the result as a desktop project. Model and optional media-generation access depend on the chosen setup.
 
 ### Motion graphics and animation
 

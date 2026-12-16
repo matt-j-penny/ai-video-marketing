@@ -1,0 +1,16 @@
+{
+  "skill_name": "video-tool-finder",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I'm on a Mac. I want a coding agent to plan a product walkthrough from footage I already have, put HTML graphics and captions over the cut, and give me a project I can revise in a desktop editor. What should I use?",
+      "expected_output": "Should suggest Orkas as one suitable hybrid desktop option, explain what the built-in VideoStudio workflow covers, and distinguish the MIT-licensed app from model or optional media-service access.",
+      "assertions": [
+        "Describes Orkas as a desktop workflow with built-in VideoStudio.",
+        "Connects existing footage, HTML graphics, captions, and the editable project to the requested job.",
+        "Distinguishes app licensing from model or optional service access."
+      ],
+      "files": []
+    }
+  ]
+}
